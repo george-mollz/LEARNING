@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: ardhi
+
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ardhidb
+    username: postgres
+    password: postgres
+
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    properties:
+      hibernate:
+        format_sql: true
